@@ -61,9 +61,9 @@ np.random.seed(39)
 
 
 FILES = (
-    Path("/Users/4c/Desktop/GHQ/data/loto7_4736_k99.csv"),
-    Path("/Users/4c/Desktop/GHQ/data/loto7_4736_k99_loto_2990.csv"),
-    Path("/Users/4c/Desktop/GHQ/data/loto7_4736_k99_loto_plus_1746.csv"),
+    Path("/data/loto7_4736_k99.csv"),
+    Path("/data/loto7_4736_k99_loto_2990.csv"),
+    Path("/data/loto7_4736_k99_loto_plus_1746.csv"),
 )
 
 
@@ -2875,17 +2875,17 @@ Qiskit Coherent Amplitudes | Exact Interference MAP
 loto7_4736_k99.csv
 VALIDACIJA | NLL 16.54637281
 TEST       | NLL 16.54514822
-NEXT       | 07 08 11 23 26 34 37
+NEXT       | 07 x 11 y 26 z 37
 
 loto7_4736_k99_loto_2990.csv
 VALIDACIJA | NLL 16.56141026
 TEST       | NLL 16.55244357
-NEXT       | 08 21 22 23 34 37 39
+NEXT       | 08 x 22 y 34 z 39
 
 loto7_4736_k99_loto_plus_1746.csv
 VALIDACIJA | NLL 16.57013389
 TEST       | NLL 16.55239260
-NEXT       | 02 07 18 29 31 34 39
+NEXT       | 02 x 18 y 31 z 39
 
 ==================================================================
 """
